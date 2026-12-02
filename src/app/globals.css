@@ -128,3 +128,16 @@
     @apply font-sans;
   }
 }
+/* Dra. Esparragoza — tokens del diseño editorial (AIDesigner run c6c525c7) */
+@theme {
+  --color-cream-100: #fdf8f2;
+  --color-cream-200: #f6ede1;
+  --color-wine: #860d0d;
+  --color-sun: #ffd873;
+  --color-sage-light: #b7c9a8;
+  --color-sage-dark: #4f6145;
+  --color-ink: #261f1c;
+  --color-ink-soft: #6f645e;
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-body: var(--font-jost), "Jost", system-ui, sans-serif;
+}

@@ -47,3 +47,14 @@ next-env.d.ts
 
 # Local temp files
 temp/
+.aidesigner/*
+!.aidesigner/.gitkeep
+
+# Copiado por scripts/copy-maplibre-worker.mjs (predev/prebuild)
+public/maplibre/
+
+# Capturas y clones de sitios de terceros: se quedan solo en local, no se publican
+docs/research/
+src/components/sites/medicosnline/
+public/sites/medicosnline/
+src/app/medicosnline*.css
